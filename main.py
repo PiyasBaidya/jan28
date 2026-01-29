@@ -1,1 +1,1 @@
-print("Hello, ACC 341")
+print("Hello ACC 341")
